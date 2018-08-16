@@ -9,3 +9,8 @@
 
   2. 알고리즘 전제조건
      * 입력, 출력, 명확성, 유한성, 수행 가능성
+
+  3. 구조적 프로그래밍?? 객제지향 프로그래밍?
+     * 순차적 프로그래밍(Sequential Programming), 비구조적 프로그래밍(Non-structured programming)
+     * 절차적 프로그래밍(Procedural Programming), 구조적 프로그래밍(Structured Programming)
+     * 객체 지향 프로그래밍(Object-Oriented Programming)
